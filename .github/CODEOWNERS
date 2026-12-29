@@ -1,0 +1,8 @@
+# Code owners are asked to review pull requests that change matching files.
+# If several lines match a file, the last one applies.
+
+# Everything else: either team can review
+*            @scripps-research-it/aws-admins @scripps-research-it/aws-developers
+
+# Workflows and this file
+/.github/    @scripps-research-it/aws-admins
